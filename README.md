@@ -1,6 +1,6 @@
 # Metis Git & GitHub Workshop
 
-Hej everyone! This repository contains three small python files designed to help you practice core Git and GitHub workflows: cloning a repository, running code locally, pulling remote updates, and working with branches.
+Hej everyone! This repository contains three small python files designed to help you practice some Git and GitHub workflows: cloning a repository, running code locally, pulling remote updates, and working with branches.
 
 ---
 
