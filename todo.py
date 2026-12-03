@@ -21,11 +21,11 @@ class TodoList:
 
 def main() -> None:
     board = TodoList()
-    board.add_task("Clone the workshop repository")
+    board.add_task("Fork the workshop repository")
+    board.add_task("Clone the repository to your local machine")
     board.add_task("Create a new branch")
     board.add_task("Make changes and commit")
     board.add_task("Push changes to GitHub")
-    board.add_task("Open and merge a pull request")
     board.complete_task(0)
     board.show_tasks()
 
